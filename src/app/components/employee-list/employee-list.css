@@ -1,0 +1,41 @@
+section {
+  display: flex;
+  align-items: center;
+}
+.form-container {
+  max-width: 100%;              /* Large width */
+  margin: 50px auto;
+  padding: 50px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  font-family: 'Arial', sans-serif;
+}
+.example-label {
+  font-size: 14px;
+  margin: 0 16px 0 8px;
+  min-width: 120px;
+}
+
+.example-button-row {
+  max-width: 600px;
+}
+
+.example-button-row .mat-mdc-button-base {
+  margin: 8px 8px 8px 0;
+}
+
+.example-flex-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.actions-container {
+  display: flex;
+  justify-content: flex-end; /* Align button to right */
+  padding: 16px;            /* Add spacing around */
+}
+
+.add-btn {
+  margin-left: 16px;        /* Gap if more buttons are added */
+}

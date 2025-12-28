@@ -1,0 +1,52 @@
+<div class="p-8 m-4">
+  <div class="shadow p-6">
+    @if (isEdit) {
+    <h2 class="addheader">Edit Employee</h2>
+    } @else {
+    <h2 class="addheader">Add Employee</h2>
+    }
+
+    <form [formGroup]="emplyeeForm" (ngSubmit)="saveEmployee()">
+      <div class="w-full flex flex-wrap">
+        <mat-form-field>
+          <mat-label>Name</mat-label>
+          <input type="text" matInput placeholder="Name" formControlName="name" />
+        </mat-form-field>
+      </div>
+
+      <div class="w-full flex flex-wrap">
+        <mat-form-field>
+          <mat-label>Email</mat-label>
+          <input type="email" matInput placeholder="Email"  formControlName="email" [readonly]="isEdit" [class.readonly-field]="isEdit"/>
+        </mat-form-field>
+      </div>
+      <div class="w-full flex flex-wrap">
+        <mat-form-field>
+          <mat-label>Position</mat-label>
+          <input type="text" matInput placeholder="Position" formControlName="position" />
+        </mat-form-field>
+      </div>
+      <div class="w-full flex flex-wrap">
+        <mat-form-field>
+          <mat-label>Age</mat-label>
+          <input type="number" matInput placeholder="Age" formControlName="age" />
+        </mat-form-field>
+      </div>
+      <div class="w-full flex flex-wrap">
+        <mat-form-field>
+          <mat-label>Salary</mat-label>
+          <input type="number" matInput placeholder="Salary" formControlName="salary" />
+        </mat-form-field>
+      </div>
+      @if (isEdit) {
+      <div class="w-full flex flex-wrap">
+        <button class="btn-submit" type="submit" [disabled]="!emplyeeForm.valid">Update</button>
+      </div>
+      } @else {
+      <div class="w-full flex flex-wrap">
+        <button class="btn-submit" type="submit" [disabled]="!emplyeeForm.valid">Add</button>
+      </div>
+      }
+    </form>
+  </div>
+</div>

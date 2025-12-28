@@ -1,0 +1,89 @@
+.form-container {
+  max-width: 800px;              /* Large width */
+  margin: 50px auto;
+  padding: 50px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.18);
+  font-family: 'Arial', sans-serif;
+}
+
+
+
+.form-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+.employee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.form-group input {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.form-group input:focus {
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.3);
+  outline: none;
+}
+
+.btn-submit {
+  padding: 12px;
+  background: #1976d2;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn-submit:hover {
+  background: #0d5bbf;
+}
+.addheader {
+  font-weight: 700;
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    font-family: Arial, sans-serif;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.btn-submit{
+    width: 215px;
+    padding: 12px;
+    background: #1976d2;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+.readonly-field {
+  background-color: #f3f3f3;
+  cursor: not-allowed;
+}
