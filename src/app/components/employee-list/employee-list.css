@@ -24,6 +24,17 @@ section {
 .example-button-row .mat-mdc-button-base {
   margin: 8px 8px 8px 0;
 }
+.danger-btn {
+  margin: 5px;
+  background-color: #f44336; /* Material Red 500 */
+  color: white !important;
+  width: 20px;
+}
+
+.danger-btn:hover {
+  background-color: #d32f2f; /* Darker red on hover */
+}
+
 
 .example-flex-container {
   display: flex;

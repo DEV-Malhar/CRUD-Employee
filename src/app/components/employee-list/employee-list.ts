@@ -21,11 +21,9 @@ export class EmployeeList {
   displayedColumns: string[] = ['id', 'name', 'email', 'position', 'age', 'salary', 'action'];
   constructor(private http: Http) {}
   ngOnInit() {
-    this.httpService.getAllEmployee().subscribe((result) => {
-      setTimeout(() => {
+    this.httpService.getAllEmployee().subscribe((result) => {     
         this.employeeList = result;
-        console.log(this.employeeList);
-      });
+        console.log(this.employeeList);      
     });
     //this.loadEmployees();
   }
